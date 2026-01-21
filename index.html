@@ -1,0 +1,81 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drives with Stacy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Drives with Stacy</h1>
+        <p>Matric Farewell Rides | Car Events | Photoshoots</p>
+    </header>
+
+    <section class="hero">
+        <img src="Images/IMG5.jpg" alt="Mazda RX8 Pink" class="main-car">
+        <h2>Turn Heads on Your Special Day</h2>
+        <p>Book a ride in our iconic pink Mazda RX8 in Port Elizabeth.</p>
+        <button onclick="scrollToSection('contact')">Book Now</button>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Matric Farewell Photoshoots</h3>
+                <p>Arrive in style and capture unforgettable memories.</p>
+            </div>
+            <div class="card">
+                <h3>Car Meets & Events</h3>
+                <p>Show off the RX8 or invite us to your car-themed event.</p>
+            </div>
+            <div class="card">
+                <h3>Personal Photoshoots</h3>
+                <p>Stand out with our car as a prop for your photo session.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="Images/img1.jpg" alt="Mazda RX8">
+            <img src="Images/img2.jpg" alt="Mazda RX8">
+            <img src="Images/img3.jpg" alt="Mazda RX8">
+            <img src="Images/img4.jpg" alt="Mazda RX8">
+            <img src="Images/IMG0.jpg" alt="Mazda RX8">
+            <img src="Images/IMG6.jpg" alt="Mazda RX8">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Booking</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Drives with Stacy | Port Elizabeth, South Africa</p>
+    </footer>
+
+    <script src="script.js">
+
+        // script.js
+
+function scrollToSection(id) {
+    const section = document.getElementById(id);
+    if (section) {
+        section.scrollIntoView({ behavior: 'smooth' });
+    }
+}
+    </script>
+
+
+</body>
+</html>
